@@ -1,0 +1,21 @@
+<h1>Welcome to session class</h1>
+
+<a href="{% url 'set_session' %}"><button type="submit"> set_session </button></a>
+<br>
+{{msg}}
+<br>
+<a href="{% url 'get_session' %}"><button type="submit"> get_session </button></a>
+<br>
+
+{% if data %}
+    
+    Name: {{data.name}}
+    Email: {{data.email}}
+    Password: {{data.password}}
+
+{% endif %}    
+
+<br>
+{{msg1}}
+<br>
+<a href="{% url 'delete_session' %}"><button type="submit">delete_session</button></a>
